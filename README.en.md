@@ -13,8 +13,8 @@ Highlights:
 - **Zero quantum-SDK dependency for the local core**: reservoir, tasks and
   eigentasks run on exact numpy/scipy simulation;
 - **Full hardware pipeline open-sourced**: Origin Wukong cloud client
-  (submit/poll/ledger) + three-basis measurement + per-sample checkpointing
-  + incremental resume + a pre-submission simulator cross-validation gate;
+  (submit/poll/ledger), three-basis measurement, per-sample checkpointing,
+  incremental resume and a pre-submission simulator cross-validation gate;
 - **Three-scale hardware data bundled**: N=4/8 (180-2 chip) + N=16 (the new
   180-3 chip, full 20/20 samples);
 - The rewrite caught two observable bugs in the legacy implementation: the
