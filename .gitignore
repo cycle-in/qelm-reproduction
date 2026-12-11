@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+key*.txt
+qcloud_key.txt
+wukong_key.txt
+.DS_Store

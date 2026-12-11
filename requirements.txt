@@ -1,0 +1,5 @@
+numpy>=1.24
+scipy>=1.10
+
+# optional: hardware submission only (local experiments run without it)
+pyqpanda3>=0.5.1
