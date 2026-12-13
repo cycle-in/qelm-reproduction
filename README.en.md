@@ -1,3 +1,7 @@
+[![tests](https://github.com/cycle-in/qelm-reproduction/actions/workflows/tests.yml/badge.svg)](https://github.com/cycle-in/qelm-reproduction/actions/workflows/tests.yml)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+[![arXiv:2603.13005](https://img.shields.io/badge/arXiv-2603.13005-b31b1b.svg)](https://arxiv.org/abs/2603.13005)
+
 # QELM paper reproduction (arXiv:2603.13005)
 
 English | [简体中文](README.md)
@@ -138,6 +142,12 @@ Other paper reproductions by the same author:
   — Butterfly QNN-training reproduction (arXiv:2606.03517), exact 32-qubit
   simulation, circuit-translation validation on the same platform
   (Origin Wukong).
+
+## Citation
+
+To cite this reproduction, use [`CITATION.cff`](CITATION.cff) at the repo
+root (GitHub exposes it via the "Cite this repository" button with BibTeX
+export).
 
 ## License
 

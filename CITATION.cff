@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this reproduction in your work, please cite it."
+title: "qelm-reproduction: independent reproduction of QELM quantum extreme learning (arXiv:2603.13005)"
+authors:
+  - alias: cycle-in
+    website: "https://github.com/cycle-in"
+type: software
+license: MIT
+repository-code: "https://github.com/cycle-in/qelm-reproduction"
+keywords:
+  - quantum-computing
+  - quantum-machine-learning
+  - reservoir-computing
+  - paper-reproduction
+version: v0.1.0
+date-released: "2026-12-12"

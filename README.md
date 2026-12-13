@@ -1,3 +1,7 @@
+[![tests](https://github.com/cycle-in/qelm-reproduction/actions/workflows/tests.yml/badge.svg)](https://github.com/cycle-in/qelm-reproduction/actions/workflows/tests.yml)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+[![arXiv:2603.13005](https://img.shields.io/badge/arXiv-2603.13005-b31b1b.svg)](https://arxiv.org/abs/2603.13005)
+
 # QELM 论文复现（arXiv:2603.13005）
 
 [English](README.en.md) | 简体中文
@@ -121,6 +125,10 @@ python run_hw.py qelm 4,8 20 4000 WK_C180_2 --dry-run   # 零额度干跑
 - [butterfly-reproduction](https://github.com/cycle-in/butterfly-reproduction)
   —— Butterfly 量子神经网络训练复现（arXiv:2606.03517），32 比特精确模拟，
   同一平台（本源悟空）上验证电路翻译正确性。
+
+## 引用
+
+如需引用本复现，请使用仓库根目录的 [`CITATION.cff`](CITATION.cff)（GitHub 侧栏 "Cite this repository" 可直接导出 BibTeX）。
 
 ## License
 
