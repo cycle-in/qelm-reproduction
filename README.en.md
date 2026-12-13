@@ -1,5 +1,7 @@
 # QELM paper reproduction (arXiv:2603.13005)
 
+English | [简体中文](README.md)
+
 Independent reproduction of **Breaking concentration barriers for quantum
 extreme learning on digital quantum processors** (Dao, Yilmaz, Shehzad, …,
 Woerner, Tacchino; IBM Research Zurich et al.,
@@ -74,6 +76,11 @@ Cross-chip note: N=4/8 were collected on 180-2; N=16 on the new 180-3 chip
 (2% readout, 0.86% two-qubit error — noticeably better), so the lower
 absolute NSR is partly a chip effect.
 
+![hardware](fig/hardware_three_scales.png)
+
+(The figure regenerates from the bundled data via `python
+scripts/make_figure.py`, requires matplotlib.)
+
 ## Engineering (quota-discipline as code)
 
 - **Pre-submission simulator cross-validation**: each scale starts by
@@ -98,6 +105,7 @@ absolute NSR is partly a chip effect.
 | `qelm/tests/` | unit tests (Bell init, unitarity, known-state observables, NARMA, eigentask math) |
 | `hw/client.py` | cloud client: key load / connect / submit+poll / ledger / safety gates |
 | `hw/qelm_jobs.py` | reservoir → QProg translation + hardware collection + hardware eigentask analysis |
+| `scripts/make_figure.py` | regenerates fig/hardware_three_scales.png from bundled data |
 | `run_qelm.py` / `run_hw.py` / `run_tests.py` | launchers |
 
 Data files: `qelm/qelm_hw_new.json` (N=4/8), `qelm/qelm_hw_N16.json` (N=16),
@@ -118,6 +126,18 @@ python run_hw.py qelm 4,8 20 4000 WK_C180_2   # small scales first
 python run_hw.py qelm 16 20 4000 WK_C180_3    # incremental resume skips collected
 python run_hw.py qelm 4,8 20 4000 WK_C180_2 --dry-run   # zero-quota dry run
 ```
+
+## Sister repositories
+
+Other paper reproductions by the same author:
+
+- [nbfnet-low-vram-reproduction](https://github.com/cycle-in/nbfnet-low-vram-reproduction)
+  — NBFNet (NeurIPS 2021) on a single 6 GB mining GPU matching the official
+  4×V100 numbers, with crash forensics;
+- [butterfly-reproduction](https://github.com/cycle-in/butterfly-reproduction)
+  — Butterfly QNN-training reproduction (arXiv:2606.03517), exact 32-qubit
+  simulation, circuit-translation validation on the same platform
+  (Origin Wukong).
 
 ## License
 

@@ -1,5 +1,7 @@
 # QELM 论文复现（arXiv:2603.13005）
 
+[English](README.en.md) | 简体中文
+
 独立复现论文 **Breaking concentration barriers for quantum extreme learning on
 digital quantum processors**（Dao, Yilmaz, Shehzad, …, Woerner, Tacchino；
 IBM Research Zurich 等，[arXiv:2603.13005](https://arxiv.org/abs/2603.13005)）
@@ -63,6 +65,10 @@ IBM Research Zurich 等，[arXiv:2603.13005](https://arxiv.org/abs/2603.13005)�
 跨芯片标注：N=4/8 采于 180-2，N=16 采于新芯片 180-3（读出 2% / 2q 门
 0.86%，明显更好）——NSR 绝对值更低部分归因于芯片差异。
 
+![hardware](fig/hardware_three_scales.png)
+
+（图可用 `python scripts/make_figure.py` 从仓库自带数据重新生成，需 matplotlib。）
+
 ## 工程亮点（真机额度铁律）
 
 - **提交前云端模拟器交叉验证**：每规模开跑先用免费模拟器对拍本地精确值，
@@ -84,6 +90,7 @@ IBM Research Zurich 等，[arXiv:2603.13005](https://arxiv.org/abs/2603.13005)�
 | `qelm/tests/` | 单元测试（Bell 初态、幺正性、已知态观测量、NARMA、特征任务数学） |
 | `hw/client.py` | 云客户端：key 加载/连接/提交轮询/台账/防呆门 |
 | `hw/qelm_jobs.py` | 储备池 → QProg 翻译 + 真机采集 + 真机版特征任务分析 |
+| `scripts/make_figure.py` | 从仓库自带数据重新生成 fig/hardware_three_scales.png |
 | `run_qelm.py` / `run_hw.py` / `run_tests.py` | 启动器 |
 
 数据文件：`qelm/qelm_hw_new.json`（N=4/8）、`qelm/qelm_hw_N16.json`（N=16）、
@@ -104,6 +111,16 @@ python run_hw.py qelm 4,8 20 4000 WK_C180_2   # 先小规模
 python run_hw.py qelm 16 20 4000 WK_C180_3    # 增量续采自动跳过已采样本
 python run_hw.py qelm 4,8 20 4000 WK_C180_2 --dry-run   # 零额度干跑
 ```
+
+## 姊妹仓库
+
+同一作者的其他论文复现：
+
+- [nbfnet-low-vram-reproduction](https://github.com/cycle-in/nbfnet-low-vram-reproduction)
+  —— NBFNet（NeurIPS 2021）单张 6GB 矿卡对齐官方 4×V100 数字，含崩溃取证；
+- [butterfly-reproduction](https://github.com/cycle-in/butterfly-reproduction)
+  —— Butterfly 量子神经网络训练复现（arXiv:2606.03517），32 比特精确模拟，
+  同一平台（本源悟空）上验证电路翻译正确性。
 
 ## License
 
