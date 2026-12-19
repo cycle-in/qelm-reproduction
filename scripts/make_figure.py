@@ -78,12 +78,13 @@ def main():
     ax.set_xticks(x)
     ax.set_xticklabels(labels)
     ax.set_ylabel("downstream R2 (u[0] target)")
-    ax.set_title("retrieval R2: three regimes (20 samples)")
+    ax.set_title("retrieval R2: three regimes")
     ax.legend(fontsize=8)
     ax.grid(axis="y", alpha=0.3)
 
     fig.suptitle("QELM reproduction on real superconducting hardware "
-                 "(20 samples x 3 bases x 4000 shots per scale)", fontsize=11)
+                 "(3 bases x 4000 shots; N=4/8: 20 samples, N=16: 29 final)",
+                 fontsize=11)
     fig.tight_layout(rect=(0, 0, 1, 0.93))
     out = os.path.join(ROOT, "fig")
     os.makedirs(out, exist_ok=True)

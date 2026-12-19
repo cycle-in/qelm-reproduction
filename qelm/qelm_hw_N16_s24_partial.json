@@ -1,0 +1,21 @@
+{
+  "var_hw_mean": 0.01392325147687289,
+  "mad": 0.0,
+  "eigentask": {
+    "n_total": 192,
+    "n_resolvable": 192,
+    "median_nsr_1local": 0.01258906202090011,
+    "median_nsr_2local": 0.01947936774909953
+  },
+  "downstream": {
+    "r2_hw_raw": -4.860452646264922,
+    "r2_et_all": -3.0000851589083206,
+    "r2_et_cutoff": -3.0000851589083206,
+    "n_kept": 192,
+    "r2_local_exact": 0.9811119935628666
+  },
+  "N": 16,
+  "n_samples": 24,
+  "shots": 4000,
+  "n_tr": 16
+}
